@@ -12,13 +12,25 @@ Communication with the customer is via email and through meetings in person. Mee
 
 ### Work process
 * How and using what materials is the customer going to understand what you are going to build?
+  
+  Our group can explain to the client both verbally and in writing what we aim to accomplish and which decisions we want make. Also, we use mock-ups in the meetings to make sure whether our vision is the same as our client's vision of the project. As soon as we have working code, we can demonstrate the application to the client.
 
 * How do you determine that the customer is accepting your solution proposal?
 
-* How you are internally going to build the accepted solution (who assigns the tasks, who is going to implement it, will the tests be written, will code be reviewed, who is going to verify, who is doing the validation, etc)?
+  The client will have regular feedback from the group regarding the project. Any solutions we introduce will be changed if they are not acceptable to the client.
+
+* How are you internally going to build the accepted solution (who assigns the tasks, who is going to implement it, will the tests be written, will code be reviewed, who is going to verify, who is doing the validation, etc)?
+
+  We will let every team member have a say in which tasks they prefer and assign them accordingly if we can. If we cannot assign all the tasks taking preference into account, then we will do it on a "first pick" basis, meaning whoever called out a task first will get to do it.
 
 * When do you consider something ready to be published to the customer for review?
 
 * How do you gather feedback from the customer and/or end users?
 
+  We gather the feedback from the client in person or over email.
+
 * What is the definition of DONE on a task?
+
+  
+
+### Tasks
