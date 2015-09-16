@@ -29,7 +29,7 @@ Communication with the customer is via email and through meetings in person. Mee
 
 * How do you gather feedback from the customer and/or end users?
 
-  We gather the feedback from the client in person or over email.
+  We will gather feedback from the client in person or over email.
 
 * What is the definition of DONE on a task?
 
