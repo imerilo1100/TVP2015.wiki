@@ -12,7 +12,7 @@ ones between which the edge was deleted) and connect them with an edge, resultin
 5. The app should display one tree at a time. 
 6. The app should allow browsing through the modified trees, both one by one and in fast-forward mode.
 7. The relative position of the nodes must stay the same when browsing through the trees.
-8. The displayed tree must be rearrangeable in a drag-and-drop fashion of the nodes, while preserving the
+8. The displayed tree must be rearrangable in a drag-and-drop fashion of the nodes, while preserving the
 edges.  
 9. Alongside the displayed tree, the app should show statistics about the current tree and statistics about
 all the trees.
@@ -21,3 +21,7 @@ all the trees.
 the individual trees.
 12. Upon clicking on any of the statistics, a new window with a diagram inside it about the statistic should
 pop up.
+13. There must be an option to export statistics to a human readable .csv file, where one line represents one tree.
+14. There must be a list from where user can select which modification to perform on the tree. Only one modification can be active.  
+15. App must be programmed in a way that new modifications and statistics can be added programmatically by only creating a function in java.
+ 
