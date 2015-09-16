@@ -25,12 +25,14 @@ Communication with the customer is via email and through meetings in person. Mee
 
 * When do you consider something ready to be published to the customer for review?
 
+  We consider something ready to be reviewed by the client when we have working code that demonstrates key functionalities without crashing.
+
 * How do you gather feedback from the customer and/or end users?
 
   We gather the feedback from the client in person or over email.
 
 * What is the definition of DONE on a task?
 
-  
+  A task is done when the required functionality has been implemented, tested (depending on the task) and reviewed by all other team members.
 
 ### Tasks
