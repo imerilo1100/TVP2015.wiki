@@ -1,3 +1,7 @@
+Ultimately, the purpose of the finished project is to help researchers in discrete math in the
+analysis of properties of random spanning trees. Based on the statistical data, conjectures
+can be made about how interesting parameters behave.
+
 1. The desktop application (later on referred to as "app") must allow reading an input graph (undirected and
 unweighted) from an ASCII text file with the following format.
 2. The app must be able to produce a [spanning tree](https://en.wikipedia.org/wiki/Spanning_tree) (the main working object of the app) from an arbitrary input graph. The choice by which the spanning tree is produced doesn't matter and is left for the implementer do decide (either depth-first, breadth-first traversal or a third option).
