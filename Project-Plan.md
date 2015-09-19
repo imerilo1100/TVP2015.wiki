@@ -35,4 +35,24 @@ Communication with the customer is via email and through meetings in person. Mee
 
   A task is done when the required functionality has been implemented, tested (depending on the task) and reviewed by all other team members.
 
-### Tasks
+### Scope
+
+* Phase 0a: Produce a prototype which just creates a spanning tree and modifies it, without any visualization
+    * Implement reading the initial graph from a text file.
+    * Implement an algorithm for producing a spanning tree from an arbitrary graph.
+    * Implement the modification process.
+* Phase 0b: Produce a prototype which draws a given spanning tree.
+    * Design the layout for displaying the trees.
+    * Implement said design.
+* Phase 0c: Amend the code in 0b to visualize one modification step.
+* Phase 1: Combine all of the above to obtain the first version of the program.
+* Phase 2a: Add functionality for gathering some statistical data.
+    * Implement functions for retrieving data (# of leaves, diameter, depth) from input trees.
+* Phase 2b: Add functionality for visualizing the statistical data.
+    * Make a separate pane from the part of the window displaying the tree to show statistics.
+    * Separate it into two, one for statistics about individual trees, one for the average and standard deviation.
+    * Plug in the statistics.
+* Phase 3: Combine 2a and 2b to obtain the 2nd version of the program.
+* Phase 4: Design and implement an interface into which future developer can plug functions for gathering and visualizing additional data. This makes the program inherently extendible. Test the interface by plugging in a couple more statistical data.
+    * Design the interface.
+    * Test the interface by implementing the current statistics and plugging them in instead of the current "hard coded" statistics.
