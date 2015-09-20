@@ -15,7 +15,7 @@ can be made about how the observed parameters behave.
 4. The statistics area shows statistics about the current tree (top) and about all trees since the initial tree (bottom).   
 5. The statistics for the current tree should include:       
   5.1. diameter      
-  5.2. maximum degree 
+  5.2. maximum degree    
   5.3. depth        
   5.4. number of leaves. 
 6. The statistics across all trees since the initial tree should include:     
