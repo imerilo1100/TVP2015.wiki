@@ -22,6 +22,6 @@ the individual trees.
 12. Upon clicking on any of the statistics, a new window with a diagram inside it about the statistic should
 pop up.
 13. There must be an option to export statistics to a human readable .csv file, where one line represents one tree.
-14. There must be a list from where user can select which modification to perform on the tree. Only one modification can be active.  
+14. There must be a list from where user can select which modification to perform on the tree. Only one modification can be active at a time.  
 15. App must be programmed in a way that new modifications and statistics can be added programmatically by only creating a function in java.
  
