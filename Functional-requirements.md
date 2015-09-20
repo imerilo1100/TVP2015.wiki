@@ -26,15 +26,19 @@ for each parameter displayed for the current tree.
   7.1. Upon clicking any statistic for all trees since the initial tree, a new window with a diagram inside it about the statistic should pop up.
   7.2. There must be an option to export the statistics to a human-readable text file.
 8. On the canvas, only one tree is displayed at a time.
-9. The user can select how many modifications are performed and how quickly (possibly from a toolbar at the upper edge of the canvas for displaying trees).        
+9. The user can select how many modifications are performed and how quickly (from a toolbar at the upper edge of the canvas for displaying trees).
   9.1. One modification for a click of a button or keypress. (DEFAULT)
   9.2. In fast-forward mode, where the app will perform modifications as quickly as possible on the given hardware. In this instance, it is not necessary to visually display each subsequent tree (the current tree will be drawn when the app is no longer in fast-forward mode). There are two variations of the fast-forward mode.     
     9.2.1. The app will stay in fast-forward mode until the user tells it to stop or selects another mode.     
     9.2.2. The app will perform n modifications (n specified by user) in fast-forward mode and then stop automatically.      
   9.3. Timed-step - the program will perform one modification each time a specified amount of time has passed since the last (optional).
-
-7. The relative position of the nodes must stay the same when browsing through the trees.
-8. The displayed tree must be rearrangable in a drag-and-drop fashion of the nodes, while preserving the
-edges.  
-14. There must be a list from where user can select which modification to perform on the tree. 
-15. App must be programmed in a way that new modifications and statistics can be added programmatically by only creating a function in java.
+10. Restrictions to drawing trees:
+  10.1. The relative position of the nodes must stay the same when browsing through the trees.
+  10.2. The nodes of the displayed tree must be rearrangable in a drag-and-drop fashion, while preserving the
+edges (when the appropriate tool has been selected from the toolbar). 
+  10.3. As long as the size of the window permits it, the nodes of an arbitrarily generated tree should not overlap. 
+11. It should be possible to save or export a tree.        
+  11.1. As a Java object.
+  11.2. As text file. 
+12. If more than one type of modification has been implemented, allow the user to choose the type of modification from a list on the toolbar (optional). 
+13. It should be possible to add new types of statistics to the app by only creating one new Java class that implements the Statistics interface. 
