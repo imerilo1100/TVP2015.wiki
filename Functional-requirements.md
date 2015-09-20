@@ -26,8 +26,8 @@ for each parameter displayed for the current tree.
   7.1. Upon clicking any statistic for all trees since the initial tree, a new window with a diagram inside it about the statistic should pop up.        
   7.2. There must be an option to export the statistics to a human-readable text file.
 8. On the canvas, only one tree is displayed at a time.
-9. The user can select how many modifications are performed and how quickly (from a toolbar at the upper edge of the canvas for displaying trees).
-  9.1. One modification for a click of a button or keypress. (DEFAULT)
+9. The user can select how many modifications are performed and how quickly (from a toolbar at the upper edge of the canvas for displaying trees).          
+  9.1. One modification for a click of a button or keypress. (DEFAULT)         
   9.2. In fast-forward mode, where the app will perform modifications as quickly as possible on the given hardware. In this instance, it is not necessary to visually display each subsequent tree (the current tree will be drawn when the app is no longer in fast-forward mode). There are two variations of the fast-forward mode.     
     9.2.1. The app will stay in fast-forward mode until the user tells it to stop or selects another mode.     
     9.2.2. The app will perform n modifications (n specified by user) in fast-forward mode and then stop automatically.      
@@ -36,7 +36,7 @@ for each parameter displayed for the current tree.
   10.1. The relative position of the nodes must stay the same when browsing through the trees.       
   10.2. The nodes of the displayed tree must be rearrangable in a drag-and-drop fashion, while preserving the
 edges (when the appropriate tool has been selected from the toolbar).         
-  10.3. As long as the size of the window permits it, the nodes of an arbitrarily generated tree should not overlap. 
+  10.3. Given the default window size (1000x650), the nodes of an arbitrarily generated tree of 1000 or below nodes should not overlap. 
 11. It should be possible to save or export a tree.        
   11.1. As a Java object.     
   11.2. As text file. 
