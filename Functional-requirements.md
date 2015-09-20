@@ -20,7 +20,7 @@ can be made about how the observed parameters behave.
   5.4. number of leaves. 
 6. The statistics across all trees since the initial tree should include:     
   6.1. average        
-  6.2. standard deviation
+  6.2. standard deviation    
 for each parameter displayed for the current tree.
 7. It should be possible to perform certain operations with the statistics.     
   7.1. Upon clicking any statistic for all trees since the initial tree, a new window with a diagram inside it about the statistic should pop up.        
