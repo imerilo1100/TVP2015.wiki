@@ -2,8 +2,11 @@ Ultimately, the purpose of the finished project is to help researchers in discre
 analysis of the properties of random spanning trees. Based on the statistical data, conjectures
 can be made about how the observed parameters behave.
 
+1. The desktop application (later on referred to as "app") must be able to create or load an initial tree.  1.1. Generate an arbitrary initial tree with the specified number of nodes. 
+
+
 1. The desktop application (later on referred to as "app") must allow reading an input tree (undirected and
-unweighted) from a plain text file with the specified format.
+unweighted) from a plain text file with the specified format.  
 2. The app must be able to produce a [spanning tree](https://en.wikipedia.org/wiki/Spanning_tree) (the main working object of the app) from an arbitrary input graph. The choice by which the spanning tree is produced doesn't matter and is left for the implementer do decide (either depth-first, breadth-first traversal or a third option).
 3. A modification must be executable on the spanning tree. The modification works like this: delete a random
 edge between two nodes, yielding two subtrees, after which pick a random node from each subtree (not the same
