@@ -1,7 +1,7 @@
 1. The program must be a .jar file that can run on all desktop devices which have Java version 8 properly installed.
 2. The program must minimally be able to store statistics from the last 10 000 modifications performed on the tree.
-3. Minimal maximum number of nodes program must be able to support: 10 000.
-4. Minimal maximum number of nodes the program must be able to draw: 1 000.
+3. The maximum number of nodes the program can support must be at least 10 000.
+4. The maximum number of nodes the program can draw must be at least 1 000.
 5. The program must draw a graph with 1 000 nodes in under 10 seconds.
 6. In fast forward mode the program must do one modification in under 2 seconds.
 7. Client must be able to start the program, import a tree that's already created, and perform 2 modifications manually and fast forward 10 modifications in 5 minutes.
