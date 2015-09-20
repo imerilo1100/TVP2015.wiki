@@ -32,13 +32,13 @@ for each parameter displayed for the current tree.
     9.2.1. The app will stay in fast-forward mode until the user tells it to stop or selects another mode.     
     9.2.2. The app will perform n modifications (n specified by user) in fast-forward mode and then stop automatically.      
   9.3. Timed-step - the program will perform one modification each time a specified amount of time has passed since the last (optional).
-10. Restrictions to drawing trees:
-  10.1. The relative position of the nodes must stay the same when browsing through the trees.
+10. Restrictions to drawing trees:        
+  10.1. The relative position of the nodes must stay the same when browsing through the trees.       
   10.2. The nodes of the displayed tree must be rearrangable in a drag-and-drop fashion, while preserving the
-edges (when the appropriate tool has been selected from the toolbar). 
+edges (when the appropriate tool has been selected from the toolbar).         
   10.3. As long as the size of the window permits it, the nodes of an arbitrarily generated tree should not overlap. 
 11. It should be possible to save or export a tree.        
-  11.1. As a Java object.
+  11.1. As a Java object.     
   11.2. As text file. 
 12. If more than one type of modification has been implemented, allow the user to choose the type of modification from a list on the toolbar (optional). 
 13. It should be possible to add new types of statistics to the app by only creating one new Java class that implements the Statistics interface. 
