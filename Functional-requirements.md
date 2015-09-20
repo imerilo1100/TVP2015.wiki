@@ -8,8 +8,8 @@ can be made about how the observed parameters behave.
   1.3. Load a pre-generated or previously saved tree object.     
   1.4. Construct a spanning tree object from a plain text file with the specified format.     
   1.5. Allow the user to manually construct an initial tree (optional).    
-2. Random modifications must be executable on the spanning tree, one at a time. 
-  2.1 Relocating a random edge. The implementation must be equivalent to picking a random edge not in the graph, adding it to the tree, and then removing any conflicting edges (that would result in loops). 
+2. Random modifications must be executable on the spanning tree, one at a time.     
+  2.1 Relocating a random edge. The implementation must be equivalent to picking a random edge not in the graph, adding it to the tree, and then removing any conflicting edges (that would result in loops) without breaking the tree into sub-trees.     
   2.2. Other modifications (optional; to be specified by the client). 
 
 3. A modification must be executable on the spanning tree. The modification works like this: delete a random
