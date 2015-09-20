@@ -10,24 +10,31 @@ can be made about how the observed parameters behave.
   1.5. Allow the user to manually construct an initial tree (optional).    
 2. Random modifications must be executable on the spanning tree, one at a time.     
   2.1 Relocating a random edge. The implementation must be equivalent to picking a random edge not in the graph, adding it to the tree, and then removing any conflicting edges (that would result in loops) without breaking the tree into sub-trees.     
-  2.2. Other modifications (optional; to be specified by the client). 
+  2.2. Other modifications the user can select from (optional; to be specified by the client). 
+3. The app must have a graphical user interface (GUI) consisting of two parts: a canvas for displaying trees (right), and a statistics area (left). 
+4. The statistics area shows statistics about the current tree (top) and about all trees since the initial tree (bottom).   
+5. The statistics for the current tree should include:       
+  5.1. diameter      
+  5.2. maximum degree 
+  5.3. depth
+  5.4. number of leaves. 
+6. The statistics across all trees since the initial tree should include:     
+  6.1. average
+  6.2. standard deviation
+for each parameter displayed for the current tree.
+7. It should be possible to perform certain operations with the statistics.     
+  7.1. Upon clicking any statistic for all trees since the initial tree, a new window with a diagram inside it about the statistic should pop up.
+  7.2. There must be an option to export the statistics to a human-readable text file.
+8. On the canvas, only one tree is displayed at a time.
+9. The user can select how many modifications are performed and how quickly (possibly from a toolbar at the upper edge of the canvas for displaying trees).        
+  9.1. One modification for a click of a button or keypress. (DEFAULT)
+  9.2. In fast-forward mode, where the app will perform modifications as quickly as possible on the given hardware. In this instance, it is not necessary to visually display each subsequent tree (the current tree will be drawn when the app is no longer in fast-forward mode). There are two variations of the fast-forward mode.     
+    9.2.1. The app will stay in fast-forward mode until the user tells it to stop or selects another mode.     
+    9.2.2. The app will perform n modifications (n specified by user) in fast-forward mode and then stop automatically.      
+  9.3. Timed-step - the program will perform one modification each time a specified amount of time has passed since the last (optional).
 
-3. A modification must be executable on the spanning tree. The modification works like this: delete a random
-edge between two nodes, yielding two subtrees, after which pick a random node from each subtree (not the same
-ones between which the edge was deleted) and connect them with an edge, resulting in a valid tree.
-4. Each tree the modification is executed upon, must be preserved.
-5. The app should display one tree at a time. 
-6. The app should allow browsing through the modified trees, both one by one and in fast-forward mode.
 7. The relative position of the nodes must stay the same when browsing through the trees.
 8. The displayed tree must be rearrangable in a drag-and-drop fashion of the nodes, while preserving the
 edges.  
-9. Alongside the displayed tree, the app should show statistics about the current tree and statistics about
-all the trees.
-10. The individual tree statistics should include the diameter, maximum degree, depth and number of leaves.
-11. The statistics over all the trees should show the average and standard deviation of all the parameters of
-the individual trees.
-12. Upon clicking on any of the statistics, a new window with a diagram inside it about the statistic should
-pop up.
-13. There must be an option to export statistics to a human readable .csv file, where one line represents one tree.
-14. There must be a list from where user can select which modification to perform on the tree. Only one modification can be active at a time.  
+14. There must be a list from where user can select which modification to perform on the tree. 
 15. App must be programmed in a way that new modifications and statistics can be added programmatically by only creating a function in java.
