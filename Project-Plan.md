@@ -60,5 +60,6 @@ Communication with the client is done via email and through meetings in person. 
      * Implement reading trees from text files and writing them down in this format. 
 * Phase 5 (first half 4th iteration)
      * Implement statistics since initial tree. 
+     * Implement visualizing statistics. 
 * Phase 6 (second half 4th iteration, ends on 7 November)
      * Implement visual diagrams for data. 
