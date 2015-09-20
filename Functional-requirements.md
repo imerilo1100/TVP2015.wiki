@@ -6,7 +6,7 @@ can be made about how the observed parameters behave.
   1.1. Generate any arbitrary initial tree (can be hardcoded for first implementation).     
   1.2. Generate an arbitrary initial tree with the specified number of nodes and/or edges.     
   1.3. Load a pre-generated or previously saved tree object.     
-  1.4. Construct a spanning tree object from a plain text file with the specified format.     
+  1.4. Construct a spanning tree object from a plain text file with the specified format. If the text file does not specify a valid tree, an error will be given.   
   1.5. Allow the user to manually construct an initial tree (optional).    
 2. Random modifications must be executable on the spanning tree, one at a time.     
   2.1 Relocating a random edge. The implementation must be equivalent to picking a random edge not in the graph, adding it to the tree, and then removing any conflicting edges (that would result in loops) without breaking the tree into sub-trees.     
