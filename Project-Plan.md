@@ -41,29 +41,24 @@ Communication with the client is done via email and through meetings in person. 
      * Establish project requirements (functional and non-functional).
      * Create project base structure. 
      * Research different tree implementations.
-* Phase 2 (first part of 2nd iteration)
-
-21 September: 1st iteration (two weeks)
-12 October: 2nd iteration (three weeks)
-9 November: 3rd iteration (four weeks)
-7 December: 4th iteration (four weeks) 
-
-* Phase 0a: Produce a prototype which just creates a spanning tree and modifies it, without any visualization
-    * Implement reading the initial graph from a text file.
-    * Implement an algorithm for producing a spanning tree from an arbitrary graph.
-    * Implement the modification process.
-* Phase 0b: Produce a prototype which draws a given spanning tree.
-    * Design the layout for displaying the trees.
-    * Implement said design.
-* Phase 0c: Amend the code in 0b to visualize one modification step.
-* Phase 1: Combine all of the above to obtain the first version of the program.
-* Phase 2a: Add functionality for gathering some statistical data.
-    * Implement functions for retrieving data (# of leaves, diameter, depth) from input trees.
-* Phase 2b: Add functionality for visualizing the statistical data.
-    * Make a separate pane from the part of the window displaying the tree to show statistics.
-    * Separate it into two, one for statistics about individual trees, one for the average and standard deviation.
-    * Plug in the statistics.
-* Phase 3: Combine 2a and 2b to obtain the 2nd version of the program.
-* Phase 4: Design and implement an interface into which future developer can plug functions for gathering and visualizing additional data. This makes the program inherently extendible. Test the interface by plugging in a couple more statistical data.
-    * Design the interface.
-    * Test the interface by implementing the current statistics and plugging them in instead of the current "hard coded" statistics.
+* Phase 1 (first week of 2nd iteration)
+     * Choose optimal tree implementation.
+     * Implement (if custom) or import it (if using pre-existing library). 
+     * Implement a method for generating an arbitrary tree. 
+     * Implement a method for randomly modifying the tree. 
+     * Test methods. 
+* Phase 2 (two last weeks of 2nd iteration, ends on 12. October)
+     * Create basic project application graphical user interface. 
+     * Implement drawing of tree. 
+     * Implement calling tree modification from GUI and updating the graphical representation of the tree. 
+* Phase 3 (first half 3rd iteration)
+     * Implement statistics for current tree.
+     * Create placeholders for general statistics. 
+     * Implement fast-forward mode. 
+* Phase 4 (second half 3rd iteration, ends on 9 November)
+     * Implement saving and loading of trees. 
+     * Implement reading trees from text files and writing them down in this format. 
+* Phase 5 (first half 4th iteration)
+     * Implement statistics since initial tree. 
+* Phase 6 (second half 4th iteration, ends on 7 November)
+     * Implement visual diagrams for data. 
