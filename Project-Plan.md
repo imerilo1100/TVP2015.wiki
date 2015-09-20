@@ -37,6 +37,16 @@ Communication with the client is done via email and through meetings in person. 
   A task is done when the required functionality has been implemented, tested (depending on the task),  reviewed by all other team members, and the client has accepted our solution for this part of the project.
 
 ### **Scope**
+* Phase 0 (1st iteration, ends 21. September)
+     * Establish project requirements (functional and non-functional).
+     * Create project base structure. 
+     * Research different tree implementations.
+* Phase 2 (first part of 2nd iteration)
+
+21 September: 1st iteration (two weeks)
+12 October: 2nd iteration (three weeks)
+9 November: 3rd iteration (four weeks)
+7 December: 4th iteration (four weeks) 
 
 * Phase 0a: Produce a prototype which just creates a spanning tree and modifies it, without any visualization
     * Implement reading the initial graph from a text file.
