@@ -21,7 +21,7 @@ can be made about how the observed parameters behave.
 6. The statistics across all trees since the initial tree must, for each parameter displayed for the current tree, include:     
   6.1. average        
   6.2. standard deviation    
-7. It is be possible to perform certain operations with the statistics.     
+7. It must be possible to perform certain operations with the statistics.     
   7.1. Upon clicking any statistic for all trees since the initial tree, a new window with a diagram inside it about the statistic must pop up.        
   7.2. There must be an option to export the statistics to a human-readable text file.
 8. On the canvas, only one tree is displayed at a time.
