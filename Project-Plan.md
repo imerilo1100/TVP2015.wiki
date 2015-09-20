@@ -42,15 +42,15 @@ Communication with the client is done via email and through meetings in person. 
      * Create project base structure. 
      * Research different tree implementations.
 * Phase 1 (first week of 2nd iteration)
-     * Choose optimal tree implementation.
-     * Implement (if custom) or import it (if using pre-existing library). 
-     * Implement a method for generating an arbitrary tree. 
-     * Implement a method for randomly modifying the tree. 
-     * Test methods.
+     * Choose optimal tree implementation. 1h Mihkel
+     * Implement (if custom) or import it (if using pre-existing library). 0,5 - 2h Hans
+     * Implement a method for generating an arbitrary tree. 4h Mihkel
+     * Implement a method for randomly modifying the tree. 5h Hans
+     * Test methods. 3h Indrek
 * Phase 2 (two last weeks of 2nd iteration, ends on 12. October)
-     * Create basic project application graphical user interface. 
-     * Implement drawing of tree. 
-     * Implement calling tree modification from GUI and updating the graphical representation of the tree. 
+     * Create basic project application graphical user interface. 8h Madis
+     * Implement drawing of tree. 10h Iris
+     * Implement calling tree modification from GUI and updating the graphical representation of the tree. 15h Iris
 * Phase 3 (first half 3rd iteration)
      * Implement statistics for current tree.
      * Create placeholders for general statistics. 
