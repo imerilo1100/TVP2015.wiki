@@ -16,14 +16,14 @@ can be made about how the observed parameters behave.
 5. The statistics for the current tree should include:       
   5.1. diameter      
   5.2. maximum degree 
-  5.3. depth
+  5.3. depth        
   5.4. number of leaves. 
 6. The statistics across all trees since the initial tree should include:     
-  6.1. average
+  6.1. average        
   6.2. standard deviation
 for each parameter displayed for the current tree.
 7. It should be possible to perform certain operations with the statistics.     
-  7.1. Upon clicking any statistic for all trees since the initial tree, a new window with a diagram inside it about the statistic should pop up.
+  7.1. Upon clicking any statistic for all trees since the initial tree, a new window with a diagram inside it about the statistic should pop up.        
   7.2. There must be an option to export the statistics to a human-readable text file.
 8. On the canvas, only one tree is displayed at a time.
 9. The user can select how many modifications are performed and how quickly (from a toolbar at the upper edge of the canvas for displaying trees).
