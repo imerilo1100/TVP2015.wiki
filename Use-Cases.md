@@ -16,4 +16,4 @@
     * A working .jar file is downloaded from the code repo.
 * Post-conditions: A textual description that defines a constraint on the system when the use case ends
     * The user ends up with one tree, which he/she can then modify/rearrange as he/she desires.
-* Related issues: 
+* Related issues: [13](https://github.com/imerilo1100/TVP2015/issues/13), [15](https://github.com/imerilo1100/TVP2015/issues/15)
