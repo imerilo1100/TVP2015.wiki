@@ -9,7 +9,6 @@
         * Load a tree object saved from previous use of the program;
         * Load a tree from a text file;
         * Construct the tree node-by-node and edge-by-edge.
-    3. The user proceeds with modifying the tree and collecting statistical data.
 * Special Requirements:
     * When the tree is read from a text file, the text file must abide to a certain format or an error is produced stating that the text file is invalid.
 * Preconditions: 
@@ -17,3 +16,22 @@
 * Post-conditions: A textual description that defines a constraint on the system when the use case ends
     * The user ends up with one tree, which he/she can then modify/rearrange as he/she desires.
 * Related issues: [13](https://github.com/imerilo1100/TVP2015/issues/13), [15](https://github.com/imerilo1100/TVP2015/issues/15)
+
+### Use Case 2
+
+* Name: Using a random modification on a tree
+* Brief Description: After an initial tree is generated the user is going to make the program execute a random modification on the tree.
+* Flow of Events: 
+    1. The user starts the program.
+    2. The user generates an initial tree using the program.
+    3. The user selects one of the following methods of performing a modification on the tree:
+        * One modification for a click of a button or key-press;
+        * Fast-forward mode, where the app must perform modifications as quickly as possible on the given hardware;
+        * Timed-step - the program must perform one modification each time a specified amount of time has passed since the last (optional).
+* Special Requirements:
+    * When the tree is read from a text file, the text file must abide to a certain format or an error is produced stating that the text file is invalid.
+* Preconditions: 
+    * A working .jar file is downloaded from the code repo.
+* Post-conditions: A textual description that defines a constraint on the system when the use case ends
+    * The user ends up with one tree, which he/she can then modify/rearrange as he/she desires.
+* Related issues: [13](https://github.com/imerilo1100/TVP2015/issues/13), [14](https://github.com/imerilo1100/TVP2015/issues/14), [15](https://github.com/imerilo1100/TVP2015/issues/15), [17](https://github.com/imerilo1100/TVP2015/issues/17)
