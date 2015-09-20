@@ -2,7 +2,7 @@ Ultimately, the purpose of the finished project is to help researchers in discre
 analysis of the properties of random spanning trees. Based on the statistical data, conjectures
 can be made about how the observed parameters behave.
 
-1. The desktop application (later on referred to as "app") must be able to create or load an initial tree.     1. Generate an arbitrary initial tree with the specified number of nodes. 
+1. The desktop application (later on referred to as "app") must be able to create or load an initial tree.     - Generate an arbitrary initial tree with the specified number of nodes. 
 
 
 1. The desktop application (later on referred to as "app") must allow reading an input tree (undirected and
