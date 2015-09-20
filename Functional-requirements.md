@@ -3,7 +3,7 @@ analysis of the properties of random spanning trees. Based on the statistical da
 can be made about how the observed parameters behave.
 
 1. The desktop application (later on referred to as "app") must be able to create or load an initial tree.     
-- Generate an arbitrary initial tree with the specified number of nodes. 
+1.1. Generate an arbitrary initial tree with the specified number of nodes. 
 
 
 1. The desktop application (later on referred to as "app") must allow reading an input tree (undirected and
