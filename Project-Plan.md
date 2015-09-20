@@ -46,7 +46,7 @@ Communication with the client is done via email and through meetings in person. 
      * Implement (if custom) or import it (if using pre-existing library). 
      * Implement a method for generating an arbitrary tree. 
      * Implement a method for randomly modifying the tree. 
-     * Test methods. 
+     * Test methods.
 * Phase 2 (two last weeks of 2nd iteration, ends on 12. October)
      * Create basic project application graphical user interface. 
      * Implement drawing of tree. 
