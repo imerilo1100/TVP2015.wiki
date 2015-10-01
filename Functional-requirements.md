@@ -22,7 +22,7 @@ can be made about how the observed parameters behave.
   6.2. standard deviation    
 7. It must be possible to perform certain operations with the statistics.     
   7.1. Upon clicking any statistic for all trees since the initial tree, a new window with a diagram inside it about the statistic must pop up.        
-  7.2. There must be an option to export the statistics to a human-readable text file.
+  7.2. There must be an option to export the statistics to a human-readable text file.  
   7.3. There must be an option to export data about the tree to a human-readable text file
 8. On the canvas, only one tree is displayed at a time.
 9. The user can select how many modifications are performed and how quickly (from a toolbar at the upper edge of the canvas for displaying trees).          
@@ -38,7 +38,7 @@ edges (when the appropriate tool has been selected from the toolbar).
   10.3. Given the default window size (1000x650), the nodes of an arbitrarily generated tree of 1000 or below nodes do not overlap. 
 11. It must be possible to save or export a tree.        
   11.1. As a Java object.     
-  11.2. As text file. 
+  11.2. As text file.   
   11.3. When saving, node position must be saved also!
 12. If more than one type of modification has been implemented, allow the user to choose the type of modification from a list on the toolbar (optional). 
 13. It must be possible to add new types of statistics to the app by only creating one new Java class that implements the Statistics interface. 
