@@ -46,3 +46,5 @@ The [template](http://epf.eclipse.org/wikis/openup/core.tech.common.extend_supp/
 * Flow of Events: Once the user has imported or generated a tree, resulting in at least one tree, statistics on left appear, displaying different parameters of the tree.
 * Preconditions: The user has a tree displayed in the program window.
 * Related mock-up screens: [1](https://moqups.com/indrek92@gmail.com/avrBH4nU/p:ae92cab5b)
+
+### Use case 4
