@@ -15,6 +15,14 @@
 ---
 
 ### Release notes
+* The basic GUI is set up.
+* Drawing the initial tree in a circular layout.
+* The modification process is implemented in 4 different ways with a button for each:
+   * performing it once;
+   * performing it every 1 second (timed step);
+   * performing 1000 times in a row;
+   * performing 500 times in a second (fast-forward mode).
+* Displaying said modifications on the tree.
 ### Build
 The build tool used for this project is [Maven](https://maven.apache.org/). All the usual maven commands apply. To build the project, run `mvn compile` in the directory where `pom.xml` resides, which compiles the source code and additionally produces an executable jar file, found in the `target` directory and executable by command `java -jar <filename>` where `<filename>` is the executable jar.
 
