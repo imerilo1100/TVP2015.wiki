@@ -21,7 +21,7 @@ The [template](http://epf.eclipse.org/wikis/openup/core.tech.common.extend_supp/
 
 ### Use Case 2
 
-* Name: Using a random modification on a tree
+* Name: Using a random modification on a tree.
 * Brief Description: After an initial tree is generated the user is going to make the program execute a random modification on the tree.
 * Flow of Events: 
     1. The user starts the program.
@@ -41,7 +41,7 @@ The [template](http://epf.eclipse.org/wikis/openup/core.tech.common.extend_supp/
 
 ### Use case 3
 
-* Name: Examining statistics for current tree
+* Name: Examining statistics for current tree.
 * Brief Description: The program allows the user to examine the statistics of the current (displayed) tree.
 * Flow of Events:
     1. The user selects one of the following methods of performing a modification on the tree:
@@ -59,7 +59,7 @@ The [template](http://epf.eclipse.org/wikis/openup/core.tech.common.extend_supp/
 
 ### Use case 4
 
-* Name: Examining combined statistics for all modifications performed on the initial tree
+* Name: Examining combined statistics for all modifications performed on the initial tree.
 * Brief Description: The program allows the user to examine the combined statistics for all modifications performed on the initial tree
 * Flow of Events: 
     1. The user selects one of the following methods of performing a modification on the tree:
@@ -73,4 +73,19 @@ The [template](http://epf.eclipse.org/wikis/openup/core.tech.common.extend_supp/
     * The program is running and has a tree to perform modifications on.
 * Post-conditions:
     * The user ends up with one tree, which he/she can then modify/rearrange as he/she desires and can see the combined statistics for all modifications performed on the initial tree in the bottom left corner of the application.
+* Related issues:
+
+### Use Case 5
+
+* Name: Exporting the statistics.
+* Brief Description: The program allows the user to to export the statistics for the current tree and/or the combined statistics for all modifications performed the initial tree.
+* Flow of Events:
+    1. The user clicks on the "Export" button located in the upper left side of the application window.
+    2. 
+* Special Requirements:
+    
+* Preconditions: 
+    
+* Post-conditions:
+   
 * Related issues:
