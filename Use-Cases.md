@@ -42,7 +42,7 @@ The [template](http://epf.eclipse.org/wikis/openup/core.tech.common.extend_supp/
 ### Use case 3
 
 * Name: Examining statistics for current tree.
-* Brief Description: The program allows the user to examine the statistics of the current (displayed) tree.
+* Brief Description: The user can examine the statistics of the current (displayed) tree.
 * Flow of Events:
     1. The user selects one of the following methods of performing a modification on the tree:
         * One modification for a click of a button or key-press;
@@ -60,7 +60,7 @@ The [template](http://epf.eclipse.org/wikis/openup/core.tech.common.extend_supp/
 ### Use case 4
 
 * Name: Examining combined statistics for all modifications performed on the initial tree.
-* Brief Description: The program allows the user to examine the combined statistics for all modifications performed on the initial tree
+* Brief Description: The user can examine the combined statistics for all modifications performed on the initial tree
 * Flow of Events: 
     1. The user selects one of the following methods of performing a modification on the tree:
         * One modification for a click of a button or key-press;
@@ -78,7 +78,7 @@ The [template](http://epf.eclipse.org/wikis/openup/core.tech.common.extend_supp/
 ### Use Case 5
 
 * Name: Exporting the statistics to a text file.
-* Brief Description: The program allows the user to export the statistics for the current tree and/or the combined statistics for all modifications performed on the initial tree to a human-readable text file.
+* Brief Description: The user can choose to export the statistics for the current tree and/or the combined statistics for all modifications performed on the initial tree to a human-readable text file.
 * Flow of Events:
     1. The user clicks on the "Export" button located in the upper left side of the application window.
     2. The statistics for the current tree and the combined statistics for all modifications performed on the initial tree are exported to a user specified folder in the form of a text file.
@@ -88,6 +88,41 @@ The [template](http://epf.eclipse.org/wikis/openup/core.tech.common.extend_supp/
     * The program is running and has a tree to work with.
 * Post-conditions:
     * The program remains in the same state. A human-readable text file is generated in the user specified location with the statistics of the current tree and the combined statistics for all modifications performed on the initial tree.
+* Related issues:
+
+### Use Case 6
+
+* Name: Examining the diagram of a statistic for all modifications performed on the initial tree.
+* Brief Description: The user can examine a diagram of a statistic for all modifications performed on the initial tree.
+* Flow of Events:
+    1. The user clicks on any of the given statistics for all modifications performed on the initial tree in the bottom left side of the application.
+    2. A new window pops up with a diagram about the statistic for all modifications performed on the initial tree.
+* Special Requirements:
+    * None
+* Preconditions: 
+    * The program is running and has a tree to work with.
+* Post-conditions:
+    * A new window with a diagram about the statistic for all modifications performed on the initial tree pops up, rest of the program remains in the previous state.
+* Related issues:
+
+### Use Case 7
+
+* Name: Exporting a tree.
+* Brief Description: The user can choose to export the current tree to a specified location.
+* Flow of Events:
+    1. The user clicks on the "Export" button located in the upper left side of the application window.
+    2. A new window pops up with the following options:
+        * "Export statistics for the current tree."
+        * "Export combined statistics for all modifications performed on the initial tree."
+        * "Export the current tree"
+    3. The user chooses the "Export the current tree" option.
+    4. 
+* Special Requirements:
+    * None
+* Preconditions: 
+    * The program is running and has a tree to work with.
+* Post-conditions:
+    * The program remains in the same state. A text file is generated at the user specified location with the data about the tree (node locations and edges between nodes).
 * Related issues:
 
 ### TEMPLATE
@@ -103,4 +138,3 @@ The [template](http://epf.eclipse.org/wikis/openup/core.tech.common.extend_supp/
 * Post-conditions:
    
 * Related issues:
-
