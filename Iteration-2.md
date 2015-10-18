@@ -23,6 +23,7 @@
    * performing 1000 times in a row;
    * performing 500 times in a second (fast-forward mode).
 * Displaying said modifications on the tree.
+
 ### Build
 The build tool used for this project is [Maven](https://maven.apache.org/). All the usual maven commands apply. To build the project, run `mvn compile` in the directory where `pom.xml` resides, which compiles the source code and additionally produces an executable jar file, found in the `target` directory and executable by command `java -jar <filename>` where `<filename>` is the executable jar.
 
