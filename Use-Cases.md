@@ -55,8 +55,8 @@ The [template](http://epf.eclipse.org/wikis/openup/core.tech.common.extend_supp/
     * The program is running and has a tree to perform modifications on.
 * Post-conditions:
     * The user ends up with one tree, which he/she can then modify/rearrange as he/she desires and can see the statistics for the current tree in the upper left corner of the application.
-* Related mock-up screens: [1](https://moqups.com/indrek92@gmail.com/avrBH4nU/p:ae92cab5b)
 * Related issues: [19](https://github.com/imerilo1100/TVP2015/issues/19), [20](https://github.com/imerilo1100/TVP2015/issues/20), [22](https://github.com/imerilo1100/TVP2015/issues/22), [28](https://github.com/imerilo1100/TVP2015/issues/28), [29](https://github.com/imerilo1100/TVP2015/issues/29)
+* Related mock-up screens: [1](https://moqups.com/indrek92@gmail.com/avrBH4nU/p:ae92cab5b)
 
 ### Use case 4
 
