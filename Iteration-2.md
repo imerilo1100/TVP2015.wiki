@@ -20,6 +20,7 @@ The build tool used for this project is [Maven](https://maven.apache.org/). All 
 ### CI
 CI is waive for those teams  developing a desktop app. In this case, the grade for the "CI" criterion in iterations 2-4, will be equal to the average of the grade for "automated build" and the grade for the "automated testing".
 ### Scope
+[Project plan - Scope](https://github.com/imerilo1100/TVP2015/wiki/Project-Plan#scope)
 ### Requirements
 [[Detailed requirements|Use Cases]], beginning with the [3rd one](https://github.com/imerilo1100/TVP2015/wiki/Use-Cases#use-case-3).
 ### VCS
