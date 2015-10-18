@@ -31,3 +31,5 @@ CI is waive for those teams  developing a desktop app. In this case, the grade f
 ### App: use cases
 ### App: ease of use
 ### App: bugs
+Currently there are no known bugs.   
+[Issue tracker, label:bug, milestone: 2nd Iteration](https://github.com/imerilo1100/TVP2015/issues?q=is%3Aopen+is%3Aissue+milestone%3A%222nd+Iteration%22+label%3Abug)
