@@ -25,8 +25,9 @@ CI is waive for those teams  developing a desktop app. In this case, the grade f
 ### Requirements
 [[Detailed requirements|Use Cases]], beginning with the [3rd one](https://github.com/imerilo1100/TVP2015/wiki/Use-Cases#use-case-3).
 ### VCS
-[Git home](https://github.com/imerilo1100/TVP2015) [Closed issues] (https://github.com/imerilo1100/TVP2015/issues?q=is%3Aissue+is%3Aclosed)
+[Git home](https://github.com/imerilo1100/TVP2015)
 ### Issue tracker
+[Issues](https://github.com/imerilo1100/TVP2015/issues)
 ### App: use cases
 ### App: ease of use
 ### App: bugs
