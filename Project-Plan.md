@@ -52,14 +52,18 @@ Communication with the client is done via email and through meetings in person. 
      * Implement drawing of tree. 10h Iris
      * Implement calling tree modification from GUI and updating the graphical representation of the tree. 15h Iris
 * Phase 3 (first half 3rd iteration)
-     * Implement statistics for current tree.
-     * Create placeholders for general statistics. 
-     * Implement fast-forward mode. 
+     * Implement statistics for current tree. 4h  Indrek
+     * Create placeholders for general statistics. 5h  Hans
+     * Implement fast-forward mode. 2h  Madis
+     * Basic tests for fast-forward mode and statistics. 1h Indrek
 * Phase 4 (second half 3rd iteration, ends on 9 November)
-     * Implement saving and loading of trees. 
-     * Implement reading trees from text files and writing them down in this format. 
+     * Implement saving and loading of trees. 10h  Madis
+     * Implement reading trees from text files and writing them down in this format. 10h  Iris
+     * Test saving and loading of trees. 1h Indrek
+     * Test reading trees from text files and writing them to text files. 1h Indrek
 * Phase 5 (first half 4th iteration)
-     * Implement statistics since initial tree. 
-     * Implement visualizing statistics. 
+     * Implement statistics since initial tree.  5h Iris
+     * Implement visualizing statistics. 8h Hans
+     * Advanced tests for statistics. 2h Indrek 
 * Phase 6 (second half 4th iteration, ends on 7 December)
-     * Implement visual diagrams for data. 
+     * Implement visual diagrams for data. 5h Iris
