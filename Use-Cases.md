@@ -81,13 +81,19 @@ The [template](http://epf.eclipse.org/wikis/openup/core.tech.common.extend_supp/
 * Brief Description: The user can choose to export the statistics for the current tree and/or the combined statistics for all modifications performed on the initial tree to a human-readable text file.
 * Flow of Events:
     1. The user clicks on the "Export" button located in the upper left side of the application window.
-    2. The statistics for the current tree and the combined statistics for all modifications performed on the initial tree are exported to a user specified folder in the form of a text file.
+    2. A new window pops up with the following options:
+        * "Export statistics for the current tree."
+        * "Export combined statistics for all modifications performed on the initial tree."
+        * "Export the current tree"
+    3. The user chooses the "Export statistics for the current tree" and/or "Export combined statistics for all modifications performed on the initial tree." option(s).
+    4. The user can choose to specify a folder where to export the statistics using the "Browse" button or have the statistics exported to a default location set by the program.
+    5. The user clicks the "Done" button.
 * Special Requirements:
     * None
 * Preconditions: 
     * The program is running and has a tree to work with.
 * Post-conditions:
-    * The program remains in the same state. A human-readable text file is generated in the user specified location with the statistics of the current tree and the combined statistics for all modifications performed on the initial tree.
+    * The program remains in the same state. A human-readable text file is generated in the user specified or default location with the statistics of the current tree and the combined statistics for all modifications performed on the initial tree.
 * Related issues:
 
 ### Use Case 6
@@ -116,13 +122,14 @@ The [template](http://epf.eclipse.org/wikis/openup/core.tech.common.extend_supp/
         * "Export combined statistics for all modifications performed on the initial tree."
         * "Export the current tree"
     3. The user chooses the "Export the current tree" option.
-    4. 
+    4. The user can choose to specify a folder where to export the current tree using the "Browse" button or have the current tree exported to a default location set by the program.
+    5. The user clicks the "Done" button.
 * Special Requirements:
     * None
 * Preconditions: 
     * The program is running and has a tree to work with.
 * Post-conditions:
-    * The program remains in the same state. A text file is generated at the user specified location with the data about the tree (node locations and edges between nodes).
+    * The program remains in the same state. A text file is generated at the user specified or default location with the data about the tree (node locations and edges between nodes).
 * Related issues:
 
 ### TEMPLATE
