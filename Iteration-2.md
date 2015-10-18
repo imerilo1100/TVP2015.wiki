@@ -10,6 +10,7 @@
 * [App: use cases](https://github.com/imerilo1100/TVP2015/wiki/Iteration-2#app-use-cases)
 * [App: ease of use](https://github.com/imerilo1100/TVP2015/wiki/Iteration-2#app-ease-of-use)
 * [App: bugs](https://github.com/imerilo1100/TVP2015/wiki/Iteration-2#app-bugs)
+* [Second iteration Courses page](https://courses.cs.ut.ee/2015/tvp/fall/Main/Second-iteration) (external link)
 
 ---
 
@@ -24,6 +25,7 @@ CI is waive for those teams  developing a desktop app. In this case, the grade f
 ### Requirements
 [[Detailed requirements|Use Cases]], beginning with the [3rd one](https://github.com/imerilo1100/TVP2015/wiki/Use-Cases#use-case-3).
 ### VCS
+[Git home](https://github.com/imerilo1100/TVP2015) [Closed issues] (https://github.com/imerilo1100/TVP2015/issues?q=is%3Aissue+is%3Aclosed)
 ### Issue tracker
 ### App: use cases
 ### App: ease of use
