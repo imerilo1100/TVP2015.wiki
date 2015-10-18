@@ -64,6 +64,10 @@ Communication with the client is done via email and through meetings in person. 
 * Phase 5 (first half 4th iteration)
      * Implement statistics since initial tree.  5h Iris
      * Implement visualizing statistics. 8h Hans
-     * Advanced tests for statistics. 2h Indrek 
+     * Advanced tests for statistics. 2h Indrek    
+     * Implement exporting statistics for current tree to a text file. 2h Madis    
+     * Test exporting statistics for current tree. 1h Indrek    
 * Phase 6 (second half 4th iteration, ends on 7 December)
+     * Implement exporting statistics for all modifications performed on the initial tree. 2h Madis   
+     * Test exporting statistics for all modifications performed on the initial tree. 1h Indrek    
      * Implement visual diagrams for data. 5h Iris
