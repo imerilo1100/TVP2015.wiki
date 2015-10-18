@@ -1,6 +1,6 @@
 Ultimately, the purpose of the finished project is to help researchers in discrete math in the
 analysis of the properties of random spanning trees. Based on the statistical data, conjectures
-can be made about how the observed parameters behave.
+can be made about how the observed parameters behave. The [detailed requirements](https://github.com/imerilo1100/TVP2015/wiki/Use-Cases) (in the form of use cases).
 
 1. The desktop application (later on referred to as "app") must be able to create or load an initial [spanning tree](https://en.wikipedia.org/wiki/Spanning_tree) (the main working object of the app).     
   1.1. Generate any arbitrary initial tree (can be hardcoded for first implementation).     
