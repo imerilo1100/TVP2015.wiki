@@ -113,7 +113,7 @@ The [template](http://epf.eclipse.org/wikis/openup/core.tech.common.extend_supp/
 
 ### Use Case 7
 
-* Name: Exporting a tree.
+* Name: Exporting the current tree.
 * Brief Description: The user can choose to export the current tree to a specified location.
 * Flow of Events:
     1. The user clicks on the "Export" button located in the upper left side of the application window.
@@ -132,16 +132,18 @@ The [template](http://epf.eclipse.org/wikis/openup/core.tech.common.extend_supp/
     * The program remains in the same state. A text file is generated at the user specified or default location with the data about the tree (node locations and edges between nodes).
 * Related issues:
 
-### TEMPLATE
+### Use Case 8
 
-* Name: 
-* Brief Description: 
+* Name: Saving the current tree.
+* Brief Description: The user can choose to save the current tree as a Java object.
 * Flow of Events:
-   
+    1. The user clicks on the "Save" button located in the upper left side of the application window.
+    2. The user can choose to specify a folder where to save the current tree using the "Browse" button or have the current tree saved to a default location set by the program.
+    3. The user clicks the "Done" button.
 * Special Requirements:
-    
+    * None    
 * Preconditions: 
-    
+    * The program is running and has a tree to work with.
 * Post-conditions:
-   
+    * The program remains in the same state. A .dat file (Java object) is generated at the user specified or default location with the data about the tree (node locations and edges between nodes).
 * Related issues:
