@@ -95,7 +95,7 @@ The [template](http://epf.eclipse.org/wikis/openup/core.tech.common.extend_supp/
     * The program is running and has a tree to work with.
 * Post-conditions:
     * The program remains in the same state. A human-readable text file is generated in the user specified or default location with the statistics of the current tree and the combined statistics for all modifications performed on the initial tree.
-* Related issues:
+* Related issues: [31](https://github.com/imerilo1100/TVP2015/issues/31), [32](https://github.com/imerilo1100/TVP2015/issues/32), [33](https://github.com/imerilo1100/TVP2015/issues/33), [34](https://github.com/imerilo1100/TVP2015/issues/34)
 
 ### Use Case 6
 
