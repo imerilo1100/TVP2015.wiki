@@ -41,10 +41,36 @@ The [template](http://epf.eclipse.org/wikis/openup/core.tech.common.extend_supp/
 
 ### Use case 3
 
-* Name: Statistics for current tree
+* Name: Examining statistics for current tree
 * Brief Description: The program allows the user to examine the statistics of the current (displayed) tree.
-* Flow of Events: Once the user has imported or generated a tree, resulting in at least one tree, statistics on left appear, displaying different parameters of the tree.
-* Preconditions: The user has a tree displayed in the program window.
+* Flow of Events:
+    1. The user selects one of the following methods of performing a modification on the tree:
+        * One modification for a click of a button or key-press;
+        * Fast-forward mode, where the app must perform modifications as quickly as possible on the given hardware;
+        * Timed-step - the program must perform one modification each time a specified amount of time has passed since the last (optional).
+    2. Statistics for the current tree appear in the upper left corner of the application window.
+* Special Requirements:
+    -
+* Preconditions: 
+    * The program is running and has a tree to perform modifications on.
+* Post-conditions:
+    * The user ends up with one tree, which he/she can then modify/rearrange as he/she desires and can see the statistics for the current tree in the upper left corner of the application.
 * Related mock-up screens: [1](https://moqups.com/indrek92@gmail.com/avrBH4nU/p:ae92cab5b)
 
 ### Use case 4
+
+* Name: Examining statistics for all trees since the initial tree
+* Brief Description: The program allows the user to examine the combined statistics for all the trees since the initial tree.
+* Flow of Events: 
+    1. The user selects one of the following methods of performing a modification on the tree:
+        * One modification for a click of a button or key-press;
+        * Fast-forward mode, where the app must perform modifications as quickly as possible on the given hardware;
+        * Timed-step - the program must perform one modification each time a specified amount of time has passed since the last (optional).
+    2. Statistics over all trees since the initial tree appear in the bottom left corner of the application window.
+* Special Requirements:
+    -
+* Preconditions: 
+    * The program is running and has a tree to perform modifications on.
+* Post-conditions: A textual description that defines a constraint on the system when the use case ends
+    * The user ends up with one tree, which he/she can then modify/rearrange as he/she desires and can see the statistics of all trees since the initial tree in the bottom left corner of the application.
+* Related issues:
