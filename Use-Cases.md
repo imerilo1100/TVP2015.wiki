@@ -59,18 +59,18 @@ The [template](http://epf.eclipse.org/wikis/openup/core.tech.common.extend_supp/
 
 ### Use case 4
 
-* Name: Examining statistics for all trees since the initial tree
-* Brief Description: The program allows the user to examine the combined statistics for all the trees since the initial tree.
+* Name: Examining combined statistics for all modifications performed on the initial tree
+* Brief Description: The program allows the user to examine the combined statistics for all modifications performed on the initial tree
 * Flow of Events: 
     1. The user selects one of the following methods of performing a modification on the tree:
         * One modification for a click of a button or key-press;
         * Fast-forward mode, where the app must perform modifications as quickly as possible on the given hardware;
         * Timed-step - the program must perform one modification each time a specified amount of time has passed since the last (optional).
-    2. Statistics over all trees since the initial tree appear in the bottom left corner of the application window.
+    2. Combined statistics for all modifications performed on the initial tree appear in the bottom left corner of the application window.
 * Special Requirements:
     -
 * Preconditions: 
     * The program is running and has a tree to perform modifications on.
-* Post-conditions: A textual description that defines a constraint on the system when the use case ends
-    * The user ends up with one tree, which he/she can then modify/rearrange as he/she desires and can see the statistics of all trees since the initial tree in the bottom left corner of the application.
+* Post-conditions:
+    * The user ends up with one tree, which he/she can then modify/rearrange as he/she desires and can see the combined statistics for all modifications performed on the initial tree in the bottom left corner of the application.
 * Related issues:
