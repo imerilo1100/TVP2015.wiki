@@ -50,7 +50,7 @@ The [template](http://epf.eclipse.org/wikis/openup/core.tech.common.extend_supp/
         * Timed-step - the program must perform one modification each time a specified amount of time has passed since the last (optional).
     2. Statistics for the current tree appear in the upper left corner of the application window.
 * Special Requirements:
-    -
+    * None
 * Preconditions: 
     * The program is running and has a tree to perform modifications on.
 * Post-conditions:
@@ -68,7 +68,7 @@ The [template](http://epf.eclipse.org/wikis/openup/core.tech.common.extend_supp/
         * Timed-step - the program must perform one modification each time a specified amount of time has passed since the last (optional).
     2. Combined statistics for all modifications performed on the initial tree appear in the bottom left corner of the application window.
 * Special Requirements:
-    -
+    * None
 * Preconditions: 
     * The program is running and has a tree to perform modifications on.
 * Post-conditions:
@@ -77,11 +77,25 @@ The [template](http://epf.eclipse.org/wikis/openup/core.tech.common.extend_supp/
 
 ### Use Case 5
 
-* Name: Exporting the statistics.
-* Brief Description: The program allows the user to to export the statistics for the current tree and/or the combined statistics for all modifications performed the initial tree.
+* Name: Exporting the statistics to a text file.
+* Brief Description: The program allows the user to export the statistics for the current tree and/or the combined statistics for all modifications performed on the initial tree to a human-readable text file.
 * Flow of Events:
     1. The user clicks on the "Export" button located in the upper left side of the application window.
-    2. 
+    2. The statistics for the current tree and the combined statistics for all modifications performed on the initial tree are exported to a user specified folder in the form of a text file.
+* Special Requirements:
+    * None
+* Preconditions: 
+    * The program is running and has a tree to work with.
+* Post-conditions:
+    * The program remains in the same state. A human-readable text file is generated in the user specified location with the statistics of the current tree and the combined statistics for all modifications performed on the initial tree.
+* Related issues:
+
+### TEMPLATE
+
+* Name: 
+* Brief Description: 
+* Flow of Events:
+   
 * Special Requirements:
     
 * Preconditions: 
@@ -89,3 +103,4 @@ The [template](http://epf.eclipse.org/wikis/openup/core.tech.common.extend_supp/
 * Post-conditions:
    
 * Related issues:
+
