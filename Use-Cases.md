@@ -7,9 +7,9 @@ The [template](http://epf.eclipse.org/wikis/openup/core.tech.common.extend_supp/
 * Flow of Events: 
     1. The user starts the program.
     2. The user selects one of the following methods for producing an initial tree:
-        * Generate an arbitrary tree, either by specifying the number of edges/nodes or by generating a completely random tree;
-        * Import a tree object saved from previous use of the program;
-        * Import a tree from a text file;
+        * Generate an arbitrary tree, either by specifying the number of edges/nodes or by generating a completely random tree.
+        * Import a tree object saved from previous use of the program by pressing the "Import" button.
+        * Import a tree from a text file by pressing the "Import" button.
         * Construct the tree node-by-node and edge-by-edge.
 * Special Requirements:
     * When the tree is read from a text file, the text file must abide to a certain format or an error is produced stating that the text file is invalid.
@@ -18,6 +18,7 @@ The [template](http://epf.eclipse.org/wikis/openup/core.tech.common.extend_supp/
 * Post-conditions: A textual description that defines a constraint on the system when the use case ends
     * The user ends up with one tree, which he/she can then modify/rearrange as he/she desires.
 * Related issues: [13](https://github.com/imerilo1100/TVP2015/issues/13), [15](https://github.com/imerilo1100/TVP2015/issues/15), [23](https://github.com/imerilo1100/TVP2015/issues/23), [24](https://github.com/imerilo1100/TVP2015/issues/24), [25](https://github.com/imerilo1100/TVP2015/issues/25), [26](https://github.com/imerilo1100/TVP2015/issues/26)
+* Related mock-up screens: [1](https://moqups.com/indrek92@gmail.com/avrBH4nU/p:ae92cab5b)
 
 ### Use Case 2
 
