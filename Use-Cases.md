@@ -114,6 +114,7 @@ The [template](http://epf.eclipse.org/wikis/openup/core.tech.common.extend_supp/
 * Post-conditions:
     * A new window with a diagram about the statistic for all modifications performed on the initial tree pops up, rest of the program remains in the previous state.
 * Related issues: [30](https://github.com/imerilo1100/TVP2015/issues/30)
+* Related mock-up screens:[1](https://moqups.com/indrek92@gmail.com/avrBH4nU/p:ae92cab5b), [2](https://moqups.com/indrek92@gmail.com/avrBH4nU/p:a978c2bed)
 
 ### Use Case 7
 
