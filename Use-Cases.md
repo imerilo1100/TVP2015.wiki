@@ -8,8 +8,8 @@ The [template](http://epf.eclipse.org/wikis/openup/core.tech.common.extend_supp/
     1. The user starts the program.
     2. The user selects one of the following methods for producing an initial tree:
         * Generate an arbitrary tree, either by specifying the number of edges/nodes or by generating a completely random tree;
-        * Load a tree object saved from previous use of the program;
-        * Load a tree from a text file;
+        * Import a tree object saved from previous use of the program;
+        * Import a tree from a text file;
         * Construct the tree node-by-node and edge-by-edge.
 * Special Requirements:
     * When the tree is read from a text file, the text file must abide to a certain format or an error is produced stating that the text file is invalid.
