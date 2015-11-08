@@ -151,3 +151,4 @@ The [template](http://epf.eclipse.org/wikis/openup/core.tech.common.extend_supp/
 * Post-conditions:
     * The program remains in the same state. A .dat file (Java object) is generated at the user specified or default location with the data about the tree (node locations and edges between nodes).
 * Related issues:[23](https://github.com/imerilo1100/TVP2015/issues/23), [25](https://github.com/imerilo1100/TVP2015/issues/25)
+* Related mock-up screens: [1](https://moqups.com/indrek92@gmail.com/avrBH4nU/p:ae92cab5b), [4](https://moqups.com/indrek92@gmail.com/avrBH4nU/p:a1a072899)
