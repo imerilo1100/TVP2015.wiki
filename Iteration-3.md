@@ -1,6 +1,14 @@
 ## Contents of iteration 3
 * [Build](https://github.com/imerilo1100/TVP2015/wiki/Iteration-3#build)
-* [CI](https://github.com/imerilo1100/TVP2015/wiki/Iteration-3#ci)
+* [CI](https://github.com/imerilo1100/TVP2015/wiki/Iteration-3#ci)  
+* [Automated tests] (https://github.com/imerilo1100/TVP2015/wiki/Iteration-3#ci)  
+* [Issue tracker](https://github.com/imerilo1100/TVP2015/issues?q=is%3Aopen+is%3Aissue+milestone%3A%223rd+Iteration%22)  
+* [Requirements] (https://github.com/imerilo1100/TVP2015/wiki/Use-Cases)  
+* [Scope] (https://github.com/imerilo1100/TVP2015/wiki/Project-Plan#scope)  
+* [Release notes]  
+* [App: core functionality]  
+* [App: usable] 
+* [App: bugs] (https://github.com/imerilo1100/TVP2015/issues?q=is%3Aopen+is%3Aissue+label%3Abug)  
 
 ---
 
