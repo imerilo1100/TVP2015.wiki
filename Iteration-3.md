@@ -6,8 +6,8 @@
 * [Requirements] (https://github.com/imerilo1100/TVP2015/wiki/Use-Cases)  
 * [Scope] (https://github.com/imerilo1100/TVP2015/wiki/Project-Plan#scope)  
 * [Release notes]  
-* [App: core functionality]  
-* [App: usable] 
+* [App: core functionality] (https://github.com/imerilo1100/TVP2015/wiki/Iteration-3/_edit#app-core-functionality)   
+* [App: usable] (https://github.com/imerilo1100/TVP2015/wiki/Iteration-3/_edit#app-usable)  
 * [App: bugs] (https://github.com/imerilo1100/TVP2015/issues?q=is%3Aopen+is%3Aissue+label%3Abug)  
 
 ---
@@ -20,6 +20,10 @@ The continuous integration service used by our project is [Travis CI](https://tr
 
 ### Automated tests
 Unit tests have been written for the following functionality: modifying a tree. The tests are run by Travis CI on every push to the Github repo. To manually execute the tests, run `mvn test` in the directory, where `pom.xml` resides.
+
+### App: Core functionality
+
+### App: Usable
 
 https://courses.cs.ut.ee/2015/tvp/fall/Main/Third-iteration     
 https://docs.google.com/spreadsheets/d/1hZIn-1szaxXn8qGj1CWUV0MxM6uIo7MvrFdKwirbZso/pub?output=html#       
