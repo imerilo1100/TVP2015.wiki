@@ -81,14 +81,13 @@ The [template](http://epf.eclipse.org/wikis/openup/core.tech.common.extend_supp/
 ### Use Case 5
 
 * Name: Exporting the statistics to a text file.
-* Brief Description: The user can choose to export the statistics for the current tree and/or the combined statistics for all modifications performed on the initial tree to a human-readable text file.
+* Brief Description: The user can choose to export the statistics for the current tree and the combined statistics for all modifications performed on the initial tree to a human-readable text file.
 * Flow of Events:
     1. The user clicks on the "Export" button located in the upper left side of the application window.
     2. A new window pops up with the following options:
-        * "Export statistics for the current tree."
-        * "Export combined statistics for all modifications performed on the initial tree."
-        * "Export the current tree"
-    3. The user chooses the "Export statistics for the current tree" and/or "Export combined statistics for all modifications performed on the initial tree." option(s).
+        * Export the current tree.
+        * Export the statistics.
+    3. The user chooses the "Export the statistics" option.
     4. The user can choose to specify a folder where to export the statistics using the "Browse" button or have the statistics exported to a default location set by the program.
     5. The user clicks the "Done" button.
 * Special Requirements:
@@ -98,7 +97,7 @@ The [template](http://epf.eclipse.org/wikis/openup/core.tech.common.extend_supp/
 * Post-conditions:
     * The program remains in the same state. A human-readable text file is generated in the user specified or default location with the statistics of the current tree and the combined statistics for all modifications performed on the initial tree.
 * Related issues: [31](https://github.com/imerilo1100/TVP2015/issues/31), [32](https://github.com/imerilo1100/TVP2015/issues/32), [33](https://github.com/imerilo1100/TVP2015/issues/33), [34](https://github.com/imerilo1100/TVP2015/issues/34)
-* Related mock-up screens: [1](https://moqups.com/indrek92@gmail.com/avrBH4nU/p:ae92cab5b)
+* Related mock-up screens: [1](https://moqups.com/indrek92@gmail.com/avrBH4nU/p:ae92cab5b), [3](https://moqups.com/indrek92@gmail.com/avrBH4nU/p:afa827474)
 
 ### Use Case 6
 
@@ -123,9 +122,8 @@ The [template](http://epf.eclipse.org/wikis/openup/core.tech.common.extend_supp/
 * Flow of Events:
     1. The user clicks on the "Export" button located in the upper left side of the application window.
     2. A new window pops up with the following options:
-        * "Export statistics for the current tree."
-        * "Export combined statistics for all modifications performed on the initial tree."
-        * "Export the current tree"
+        * Export the current tree.
+        * Export the statistics.
     3. The user chooses the "Export the current tree" option.
     4. The user can choose to specify a folder where to export the current tree using the "Browse" button or have the current tree exported to a default location set by the program.
     5. The user clicks the "Done" button.
@@ -136,7 +134,7 @@ The [template](http://epf.eclipse.org/wikis/openup/core.tech.common.extend_supp/
 * Post-conditions:
     * The program remains in the same state. A text file is generated at the user specified or default location with the data about the tree (node locations and edges between nodes).
 * Related issues: [23](https://github.com/imerilo1100/TVP2015/issues/23), [24](https://github.com/imerilo1100/TVP2015/issues/24), [25](https://github.com/imerilo1100/TVP2015/issues/25), [26](https://github.com/imerilo1100/TVP2015/issues/26)
-* Related mock-up screens: [1](https://moqups.com/indrek92@gmail.com/avrBH4nU/p:ae92cab5b)
+* Related mock-up screens: [1](https://moqups.com/indrek92@gmail.com/avrBH4nU/p:ae92cab5b), [3](https://moqups.com/indrek92@gmail.com/avrBH4nU/p:afa827474)
 
 ### Use Case 8
 
