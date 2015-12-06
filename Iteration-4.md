@@ -1,22 +1,22 @@
 ##Contents of iteration 4
 
-* [Release notes](https://github.com/imerilo1100/TVP2015/wiki/Iteration-4#)  
+* [Release notes](https://github.com/imerilo1100/TVP2015/wiki/Iteration-4#release-notes)  
 
-* [Response to the review](https://github.com/imerilo1100/TVP2015/wiki/Iteration-4#)
+* [Response to the review](https://github.com/imerilo1100/TVP2015/wiki/Iteration-4#response-to-the-review)
 
-* [Ease of Use](https://github.com/imerilo1100/TVP2015/wiki/Iteration-4#)
+* [Ease of Use](https://github.com/imerilo1100/TVP2015/wiki/Iteration-4#ease-of-use)
 
-* [Automatic tests](https://github.com/imerilo1100/TVP2015/wiki/Iteration-4#)
+* [Automatic tests](https://github.com/imerilo1100/TVP2015/wiki/Iteration-4#automatic-tests)
 
-* [Build](https://github.com/imerilo1100/TVP2015/wiki/Iteration-4#)  
+* [Build](https://github.com/imerilo1100/TVP2015/wiki/Iteration-4#build)  
 
 * [CI](https://github.com/imerilo1100/TVP2015/wiki/Iteration-4#ci) 
 
-* [Func tests](https://github.com/imerilo1100/TVP2015/wiki/Iteration-4#)  
+* [Func tests](https://github.com/imerilo1100/TVP2015/wiki/Iteration-4#func-tests)  
 
-* [NFR tests](https://github.com/imerilo1100/TVP2015/wiki/Iteration-4#)
+* [NFR tests](https://github.com/imerilo1100/TVP2015/wiki/Iteration-4#nfr-tests)
 
-* [Collaboration infrastructure](https://github.com/imerilo1100/TVP2015/wiki/Iteration-4#)  
+* [Collaboration infrastructure](https://github.com/imerilo1100/TVP2015/wiki/Iteration-4#collaboration-infrastructure)  
 
 ##Release notes
 
