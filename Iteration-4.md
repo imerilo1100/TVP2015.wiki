@@ -52,6 +52,7 @@ Installation test:
 Same as below  
 * .project file should be included in git in the code    
 This is a maven project so no .project file is required. See [here](https://github.com/imerilo1100/TVP2015/blob/master/README.md#how-to-import-project-to-an-ide) for information on how to import the project.  
+
 ##Ease of Use  
 
 ##Automatic tests 
