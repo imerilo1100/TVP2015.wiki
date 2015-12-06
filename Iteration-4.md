@@ -23,35 +23,35 @@
 ##Release notes
 
 ##Response to the review  
-Code review:
-*Code is clean, well-commented, and easy to follow
-No response needed
-*No apparent design issues, anti-patterns or blatantly inefficient code
-No response needed
-*No new bugs found, only known bugs already listed in the wiki
-No response needed
-*moving nodes does not move edges until the next randomizing step has been taken
-See response in suggestions.
-*are nodes supposed to be able to be moved on the statistics area on the left side?
-*fast-forward mode redraws the tree before modifying the tree
-*Could do with some more testing code
-*(Most of this is really nitpicking, not actual problems:)
-*Some anonymous inner classes (event handling code) could be replaced with lambda expressions to improve readability.
-*Some methods/variables could have weaker access (e.g in class Buttons, "protected" could be changed to "private").
-*There are a few methods that are currently not used.
-*"Magic numbers" in some places (spotted in CreateTree and StatisticsInfoPopup for example).
-*In current tree statistics "Nodecount" and "Leafcount" would make more sense as integral values as opposed to having fractional parts (as they do currently).
+Code review:  
+* Code is clean, well-commented, and easy to follow  
+No response needed  
+* No apparent design issues, anti-patterns or blatantly inefficient code  
+No response needed  
+* No new bugs found, only known bugs already listed in the wiki  
+No response needed  
+* moving nodes does not move edges until the next randomizing step has been taken  
+See response in suggestions.  
+* are nodes supposed to be able to be moved on the statistics area on the left side?  
+* fast-forward mode redraws the tree before modifying the tree  
+* Could do with some more testing code  
+* (Most of this is really nitpicking, not actual problems:)  
+* Some anonymous inner classes (event handling code) could be replaced with lambda expressions to improve readability.  
+* Some methods/variables could have weaker access (e.g in class Buttons, "protected" could be changed to "private"). 
+* There are a few methods that are currently not used.  
+* "Magic numbers" in some places (spotted in CreateTree and StatisticsInfoPopup for example).  
+* In current tree statistics "Nodecount" and "Leafcount" would make more sense as integral values as opposed to having   fractional parts (as they do currently).  
 
-Suggestions:
-*FXML and scenebuilder for better separation of application view and logic  
-Would require a redo of the project. Currently the project fills all requirements and is done in JavaFx, no additional separation is required.
-*Moving nodes with edges: update the entire canvas when the node is moved or update the connections between the moved node and the unmoved nodes  
-We already knew the issue and this will be fixed in this release.
-Installation test:
-* No project file is given, therefore the project cannot be imported. This made it harder to import the project into Eclipse.
-Same as below
-* .project file should be included in git in the code
-This is a maven project so no .project file is required. See [here](https://github.com/imerilo1100/TVP2015/blob/master/README.md#how-to-import-project-to-an-ide) for information on how to import the project.
+Suggestions:  
+* FXML and scenebuilder for better separation of application view and logic    
+Would require a redo of the project. Currently the project fills all requirements and is done in JavaFx, no additional   separation is required.  
+* Moving nodes with edges: update the entire canvas when the node is moved or update the connections between the moved node and the unmoved nodes    
+We already knew the issue and this will be fixed in this release.  
+Installation test:  
+* No project file is given, therefore the project cannot be imported. This made it harder to import the project into Eclipse.  
+Same as below  
+* .project file should be included in git in the code    
+This is a maven project so no .project file is required. See [here](https://github.com/imerilo1100/TVP2015/blob/master/README.md#how-to-import-project-to-an-ide) for information on how to import the project.  
 ##Ease of Use  
 
 ##Automatic tests 
