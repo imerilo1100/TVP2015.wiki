@@ -1,3 +1,5 @@
+As sikuli only checks against pictures it is hard to check for modifications. Therefore all modification related tests are done by hand.  
+
 1. The desktop application (later on referred to as "app") must be able to create or load an initial [spanning tree](https://en.wikipedia.org/wiki/Spanning_tree) (the main working object of the app).     
   1.1. Generate any arbitrary initial tree (can be hardcoded for first implementation).  
 Already hardcoded  
