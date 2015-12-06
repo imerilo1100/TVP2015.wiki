@@ -18,8 +18,6 @@
 
 * [NFR tests](https://github.com/imerilo1100/TVP2015/wiki/Iteration-4#nfr-tests)
 
-* [Collaboration infrastructure](https://github.com/imerilo1100/TVP2015/wiki/Iteration-4#collaboration-infrastructure)  
-
 ##Release notes
 
 ##Response to the review  
@@ -139,7 +137,3 @@ Decision: PASS
 8. The program must be comprehensible and easy to use for an academic of mathematical background. 
 9. An academic of mathematical background with basic computer skills should be able to learn the functionalities of the program without the aid of external user manual within a reasonable timeframe. 
 10. A programmer who wishes to extend the statistics with additional classes should be able to do so without studying the entire program. There should be a readme with all the necessary info on the spanning tree object, its pre-existing functions and their usage, and the structure a new statistics class must have.  
-
-
-##Collaboration infrastructure  
-[GIT homepage] (https://github.com/imerilo1100/TVP2015)
