@@ -32,15 +32,22 @@ No response needed
 No response needed  
 * moving nodes does not move edges until the next randomizing step has been taken  
 See response in suggestions.  
-* are nodes supposed to be able to be moved on the statistics area on the left side?  
+* are nodes supposed to be able to be moved on the statistics area on the left side?   
+**Iris?**
 * fast-forward mode redraws the tree before modifying the tree  
+**Iris?**
 * Could do with some more testing code  
 * (Most of this is really nitpicking, not actual problems:)  
 * Some anonymous inner classes (event handling code) could be replaced with lambda expressions to improve readability.  
-* Some methods/variables could have weaker access (e.g in class Buttons, "protected" could be changed to "private"). 
+**Iris?**  
+* Some methods/variables could have weaker access (e.g in class Buttons, "protected" could be changed to "private").  
+**Iris?** 
 * There are a few methods that are currently not used.  
+**True, as per ucdetector, methods countNodesAndLeaves and countLeaves in BasicStatistics.java are not used.**
 * "Magic numbers" in some places (spotted in CreateTree and StatisticsInfoPopup for example).  
+**Iris?**
 * In current tree statistics "Nodecount" and "Leafcount" would make more sense as integral values as opposed to having   fractional parts (as they do currently).  
+StatisticsInstance is set up for doubles as it is also used to calculate deviation and average. Average of two integers is most likely double.
 
 Suggestions:  
 * FXML and scenebuilder for better separation of application view and logic    
@@ -67,7 +74,7 @@ The continuous integration service used by our project is [Travis CI](https://tr
 
 ##NFR tests  
 1. The program must be a .jar file that can run on all desktop devices which have Java version 8 properly installed.
-.jar file can be found [here](https://s3-eu-west-1.amazonaws.com/tvp2015/TVP2015-1.0-jar-with-dependencies.jar) 
+.jar file can be found [here](https://s3-eu-west-1.amazonaws.com/tvp2015/TVP2015-1.0-jar-with-dependencies.jar)  
 Decision: PASS   
 2. The program must minimally be able to store statistics from the last 10 000 modifications performed on the tree.  
 NFR testcase 1:  
@@ -127,4 +134,3 @@ Decision: PASS
 
 ##Collaboration infrastructure  
 [GIT homepage] (https://github.com/imerilo1100/TVP2015)
-
