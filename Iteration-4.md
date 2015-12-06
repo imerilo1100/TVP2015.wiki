@@ -66,6 +66,64 @@ The continuous integration service used by our project is [Travis CI](https://tr
 ##Func tests  
 
 ##NFR tests  
+1. The program must be a .jar file that can run on all desktop devices which have Java version 8 properly installed.
+.jar file can be found [here](https://s3-eu-west-1.amazonaws.com/tvp2015/TVP2015-1.0-jar-with-dependencies.jar) 
+Decision: PASS   
+2. The program must minimally be able to store statistics from the last 10 000 modifications performed on the tree.  
+NFR testcase 1:  
+Steps:  
+1) open the application  
+2) run FastForward(1000) 10 times  
+3) open statistics and check if present  
+4) OR check LinkedList length    
+As the application stores data in LinkedLists (see Statistics.java), the list must have a value of 10,000.  
+Result:
+Manual check succesful: application stores 10 000 modifications in statistics AND the list size is 10,000.  
+Decision: PASS  
+3. The maximum number of nodes the program can support must be at least 10 000.  
+NFR testcase 2:  
+Steps:  
+1) create a tree with atleast 10,000 nodes  
+2) perform a modification on given tree  
+Results: 
+Changed tree = CreateTree.CreateCompleteTreeOffsetCircular(5, 3, 680, 620); to tree = CreateTree.CreateCompleteTreeOffsetCircular(6, 5, 680, 620);  
+Started application  
+Node count: 19531  
+All modifications performed with a slight delay  
+Decision: PASS
+4. The maximum number of nodes the program can draw must be at least 1 000.  
+NFR testcase 3:  
+Steps:  
+1) create a new tree with at least 1,000 nodes.  
+2) verify that all modifications work.  
+Result:  
+Changed tree = CreateTree.CreateCompleteTreeOffsetCircular(5, 3, 680, 620); to tree = CreateTree.CreateCompleteTreeOffsetCircular(6, 3, 680, 620); in Main.java  
+node count: 1093, all modifications work correctly  
+Decision: PASS  
+5. The program must draw a graph with 1 000 nodes in under 10 seconds.  
+NFR testcase 4:  
+Steps:  
+1)start the program with a graph with more than 1,000 nodes.
+Result:  
+Changed tree = CreateTree.CreateCompleteTreeOffsetCircular(5, 3, 680, 620); to tree = CreateTree.CreateCompleteTreeOffsetCircular(6, 3, 680, 620); in Main.java  
+ran "mvn compile"
+program started in 01:29 seconds
+click on "step"
+modification almost instant
+Decision: PASS  
+6. In fast forward mode the program must do one modification in under 2 seconds.  
+NFR testcase 5:  
+Steps:  
+1) start the application  
+2) perform fast forward(1000) modification  
+Result:  
+Modification almost instat  
+Decision: PASS  
+7. Client must be able to start the program, import a tree that's already created, and perform 2 modifications manually and fast forward 10 modifications in 5 minutes.
+8. The program must be comprehensible and easy to use for an academic of mathematical background. 
+9. An academic of mathematical background with basic computer skills should be able to learn the functionalities of the program without the aid of external user manual within a reasonable timeframe. 
+10. A programmer who wishes to extend the statistics with additional classes should be able to do so without studying the entire program. There should be a readme with all the necessary info on the spanning tree object, its pre-existing functions and their usage, and the structure a new statistics class must have.  
+
 
 ##Collaboration infrastructure  
 
