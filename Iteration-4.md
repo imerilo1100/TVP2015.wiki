@@ -14,7 +14,7 @@
 
 * [CI](https://github.com/imerilo1100/TVP2015/wiki/Iteration-4#ci) 
 
-* [Func tests](https://github.com/imerilo1100/TVP2015/wiki/Iteration-4#func-tests)  
+* [Func tests](https://github.com/imerilo1100/TVP2015/wiki/Functional-requirements-tests)  
 
 * [NFR tests](https://github.com/imerilo1100/TVP2015/wiki/Iteration-4#nfr-tests)
 
@@ -70,7 +70,6 @@ There was nothing to add as everything is already done. Build same as in [previo
 ##CI  
 The continuous integration service used by our project is [Travis CI](https://travis-ci.org/). The build history can be viewed from [HERE](https://travis-ci.org/imerilo1100/TVP2015/builds). Each time something is pushed to the Github repo, Travis builds the program and runs the tests and if it succeeds, it uploads an executable file for public use, which can be accessed from the [front page](https://github.com/imerilo1100/TVP2015).
 
-##Func tests  
 
 ##NFR tests  
 1. The program must be a .jar file that can run on all desktop devices which have Java version 8 properly installed.
@@ -84,7 +83,9 @@ Steps:
 3) open statistics and check if present  
 4) OR check LinkedList length    
 As the application stores data in LinkedLists (see Statistics.java), the list must have a value of 10,000.  
-Result:
+OK result:  
+Statistics for last 10 000 modifications stored.  
+Actual result:  
 Manual check succesful: application stores 10 000 modifications in statistics AND the list size is 10,000.  
 Decision: PASS  
 3. The maximum number of nodes the program can support must be at least 10 000.  
@@ -92,7 +93,9 @@ NFR testcase 2:
 Steps:  
 1) create a tree with atleast 10,000 nodes  
 2) perform a modification on given tree  
-Results: 
+OK result:  
+Application performs a modification.  
+Actual result:  
 Changed tree = CreateTree.CreateCompleteTreeOffsetCircular(5, 3, 680, 620); to tree = CreateTree.CreateCompleteTreeOffsetCircular(6, 5, 680, 620);  
 Started application  
 Node count: 19531  
@@ -103,15 +106,19 @@ NFR testcase 3:
 Steps:  
 1) create a new tree with at least 1,000 nodes.  
 2) verify that all modifications work.  
-Result:  
+OK result:  
+Application performs a modification on the tree  
+Actual result:  
 Changed tree = CreateTree.CreateCompleteTreeOffsetCircular(5, 3, 680, 620); to tree = CreateTree.CreateCompleteTreeOffsetCircular(6, 3, 680, 620); in Main.java  
 node count: 1093, all modifications work correctly  
 Decision: PASS  
 5. The program must draw a graph with 1 000 nodes in under 10 seconds.  
 NFR testcase 4:  
 Steps:  
-1)start the program with a graph with more than 1,000 nodes.
-Result:  
+1)start the program with a graph with more than 1,000 nodes.  
+OK result:  
+Program draws a graph with 1000 nodes in under 10 secods.  
+Actual result:    
 Changed tree = CreateTree.CreateCompleteTreeOffsetCircular(5, 3, 680, 620); to tree = CreateTree.CreateCompleteTreeOffsetCircular(6, 3, 680, 620); in Main.java  
 ran "mvn compile"
 program started in 01:29 seconds
@@ -123,7 +130,9 @@ NFR testcase 5:
 Steps:  
 1) start the application  
 2) perform fast forward(1000) modification  
-Result:  
+OK result:  
+Application performs one modification in under 2 seconds  
+Actual result:  
 Modification almost instat  
 Decision: PASS  
 7. Client must be able to start the program, import a tree that's already created, and perform 2 modifications manually and fast forward 10 modifications in 5 minutes.
