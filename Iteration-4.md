@@ -40,7 +40,7 @@ No response needed
 * moving nodes does not move edges until the next randomizing step has been taken  
 See response in suggestions.  
 * are nodes supposed to be able to be moved on the statistics area on the left side?   
-**Iris?**
+No, will append a bounding box for this.  
 * fast-forward mode redraws the tree before modifying the tree  
 As per design, trees are modified in a separate thread and that sometimes finishes before the do not update tree is called.  
 * Could do with some more testing code  
@@ -58,7 +58,7 @@ StatisticsInstance is set up for doubles as it is also used to calculate deviati
 
 Suggestions:  
 * FXML and scenebuilder for better separation of application view and logic    
-Would require a redo of the project. Currently the project fills all requirements and is done in JavaFx, no additional   separation is required.  
+Scenebuilder is deprecated. Currently the project fills all requirements and is done in JavaFx, no additional   separation is required.  
 * Moving nodes with edges: update the entire canvas when the node is moved or update the connections between the moved node and the unmoved nodes    
 We already knew the issue and this will be fixed in this release.  
 Installation test:  
