@@ -22,7 +22,7 @@ afted deadline: removed NFR-s that were not tested
 ##Release notes
 Added functionality:    
 Save and load tree - click on "save" to save current tree to a .dat file. Clicking on "save" opens a popup that has options to "browse" the save location and name the file. When not selecting a location and only name the file will be saved in the location of the application. Load works the same way. When only specifing the name it loads from application directory. When selecting an incorrect file nothing will be loaded.  
-Export statistics - click on "export statistics" to open an export pop up. Select "browse" to browse for a location or select only name to export to application directory. "Statistics for current tree" only exports the statistics visible under "Current tree statistics". Selecting "Statistics for all trees export statistics for all trees. These statistics are visible under "Statistics for all trees" when clicking on each statistic. Statistics are saved as a .csv file where the row separator is ";" and line is separated by "\n".  
+Export statistics - click on "export statistics" to open an export pop up. Select "browse" to browse for a location or select only name to export to application directory. "Statistics for current tree" only exports the statistics visible under "Current tree statistics". Selecting "Statistics for all trees" exports statistics for all trees. These statistics are visible under "Statistics for all trees" when clicking on each statistic. Statistics are saved as a .csv file where the row separator is ";" and line is separated by "\n".  
 Export and import tree -   
 
 ##Response to the review  
