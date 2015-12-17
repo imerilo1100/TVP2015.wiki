@@ -1,3 +1,4 @@
+afted deadline: removed NFR-s that were not tested
 [Grading criteria](https://courses.cs.ut.ee/2015/tvp/fall/Main/Fourth-iteration)
 [Grading Gdoc](https://docs.google.com/spreadsheets/d/1hZIn-1szaxXn8qGj1CWUV0MxM6uIo7MvrFdKwirbZso/pub?output=html#)
 ##Contents of iteration 4
