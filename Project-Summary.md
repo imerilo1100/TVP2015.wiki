@@ -5,8 +5,8 @@ Problem #2: dependency on one programmer that caused problems with staying in sc
 Problem #3: no specific times were set for developing the application, so all of the group members were rarely present at the same time.
 
 Changes that should've been made: 
-* more frequent pushes to git so that all team members could take part;
-* should have managed our time better individually;
+* should have managed our time better individually;  
+* more frequent pushes to git so that all team members could take part;  
 * should have planned out our development on the application more specifically and meet the deadlines we set for ourselves;
 
 Changes: as this is an application that relies on random we had to omit automatic testing. It was hard to design tests that implement our core UC - making modifications on the tree - as our core UC was based on random. The tests would have only covered:  
