@@ -1,4 +1,4 @@
-afted deadline: removed NFR-s that were not tested  
+afted deadline: removed NFR-s that were not tested, release notes
 [Grading criteria](https://courses.cs.ut.ee/2015/tvp/fall/Main/Fourth-iteration)
 [Grading Gdoc](https://docs.google.com/spreadsheets/d/1hZIn-1szaxXn8qGj1CWUV0MxM6uIo7MvrFdKwirbZso/pub?output=html#)
 ##Contents of iteration 4
@@ -42,7 +42,7 @@ See response in suggestions.
 * are nodes supposed to be able to be moved on the statistics area on the left side?   
 **Iris?**
 * fast-forward mode redraws the tree before modifying the tree  
-**Iris?**
+As per design, trees are modified in a separate thread and that sometimes finishes before the do not update tree is called.  
 * Could do with some more testing code  
 * (Most of this is really nitpicking, not actual problems:)  
 * Some anonymous inner classes (event handling code) could be replaced with lambda expressions to improve readability.  
