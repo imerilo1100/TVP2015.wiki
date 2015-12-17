@@ -21,9 +21,13 @@ afted deadline: removed NFR-s that were not tested
 
 ##Release notes
 Added functionality:    
-Save and load tree - click on "save" to save current tree to a .dat file. Clicking on "save" opens a popup that has options to "browse" the save location and name the file. When not selecting a location and only name the file will be saved in the location of the application. Load works the same way. When only specifing the name it loads from application directory. When selecting an incorrect file nothing will be loaded.  
-Export statistics - click on "export statistics" to open an export pop up. Select "browse" to browse for a location or select only name to export to application directory. "Statistics for current tree" only exports the statistics visible under "Current tree statistics". Selecting "Statistics for all trees" exports statistics for all trees. These statistics are visible under "Statistics for all trees" when clicking on each statistic. Statistics are saved as a .csv file where the row separator is ";" and line is separated by "\n".  
-Export and import tree -   
+Save and load tree - Saves/loads a tree to/from a .dat file. Clicking on "save" opens a popup that has options to "browse" the save location and name the file. When not selecting a location and selecting only name the file will be saved in the location of the application. Then clicking on "save" saves the three to the defined location. Load works the same way. When only specifing the name it loads from application directory. When selecting an incorrect file nothing will be loaded.  
+
+Export statistics - Statistics are saved as a .csv file where the row separator is ";" and line is separated by "\n". Click on "export" to open an export pop up. Statistics for current tree" only exports the statistics visible under "Export statitsics for current tree". Selecting "Export statistics for all trees" exports statistics for all trees. These statistics are visible under "Statistics for all trees" when clicking on each statistic. Select "browse" to browse for a location or select only name to export to application directory. " Clicking on "export" exports the statistics.  
+
+Export tree - Tree will be exported to a .txt file. Click on "export" to open the export pup up. Select "Export the current tree" and select location with "browse". If no location is selected, the default location is application directory. Pressing on "export" creates the text file where "X (x0,y0) [0-0 (x1,y1) [0-1 (x2, y2)...][1-0 (xm, ym)...]]. (xn,yn) are the coordinates, X defines the root and nodes names are in format "Integer - Integer".
+
+Save tree - tree will be loaded from a .txt file. Will be working correctly once the parser is finalized.
 
 ##Response to the review  
 Code review:  
