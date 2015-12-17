@@ -14,3 +14,6 @@ Changes: as this is an application that relies on random we had to omit automati
    2. creating a pre-made tree and testing statistics for current tree and it's export.
 
 Because the aforementioned functionality was added when we were already over time, no automatic tests were developed and everything was verified manually. Also, it would have been impossible to test loading the tree from .dat and .txt to ensure the predefined tree is loaded, because loading requires a modification by design because the tree is changed and verifying that it's excactly the one imported is not possible.
+
+Customer opinion:
+*
