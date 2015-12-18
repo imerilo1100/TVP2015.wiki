@@ -16,4 +16,4 @@ Changes: as this is an application that relies on random we had to omit automati
 Because the aforementioned functionality was added when we were already over time, no automatic tests were developed and everything was verified manually. Also, it would have been impossible to test loading the tree from .dat and .txt to ensure the predefined tree is loaded, because loading requires a modification by design because the tree is changed and verifying that it's excactly the one imported is not possible.
 
 Customer opinion:
-*
+​The possibility to acquire statistics about random processes involving spanning trees of given graphs is useful for gaining insight into processes which have to do with connectivity in communication networks etc. I hope to be able to use the software in that sense.
