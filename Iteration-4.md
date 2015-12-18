@@ -27,7 +27,7 @@ Export statistics - Statistics are saved as a .csv file where the row separator 
 
 Export tree - Tree will be exported to a .txt file. Click on "export" to open the export pup up. Select "Export the current tree" and select location with "browse". If no location is selected, the default location is application directory. Pressing on "export" creates the text file where "X (x0,y0) [0-0 (x1,y1) [0-1 (x2, y2)...][1-0 (xm, ym)...]]. (xn,yn) are the coordinates, X defines the root and nodes names are in format "Integer - Integer".
 
-Save tree - tree will be loaded from a .txt file. Will be working correctly once the parser is finalized.
+Import tree - tree will be loaded from a .txt file. Will be working correctly once the parser is finalized.
 
 ##Response to the review  
 Code review:  
